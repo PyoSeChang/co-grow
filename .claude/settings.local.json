@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npm run dev)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(mysql:*)",
+      "Bash(sudo mysql:*)",
+      "Bash(systemctl status:*)",
+      "Bash(./mvnw:*)",
+      "Bash(curl:*)",
+      "Bash(gradle:*)",
+      "Bash(netstat:*)",
+      "Bash(ss:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(java:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
